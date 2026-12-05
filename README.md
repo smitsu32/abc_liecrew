@@ -37,14 +37,14 @@ abc_liecrew/
 
 ## 解答数
 
-2026年11月時点の内訳です。
+2026年12月時点の内訳です。
 
 | ディレクトリ | 内容 | 解答数 |
 |---|---|---:|
-| `myans_py/ab` | ABC A・B問題 | 75 |
-| `myans_py/c` | ABC C問題 | 266 |
-| `myans_py/d` | ABC D問題 | 210 |
-| `myans_py/e` | ABC E問題 | 27 |
+| `myans_py/ab` | ABC A・B問題 | 76 |
+| `myans_py/c` | ABC C問題 | 267 |
+| `myans_py/d` | ABC D問題 | 211 |
+| `myans_py/e` | ABC E問題 | 28 |
 | `myans_py/EducationalDP` | Educational DP Contest | 8 |
 | `myans_py/tenkei90` | 競プロ典型90問 | 35 |
 | `myans_cpp` | ABC A〜C問題（C++） | 3 |

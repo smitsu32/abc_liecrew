@@ -43,7 +43,7 @@ abc_liecrew/
 |---|---|---:|
 | `myans_py/ab` | ABC A・B問題 | 76 |
 | `myans_py/c` | ABC C問題 | 268 |
-| `myans_py/d` | ABC D問題 | 211 |
+| `myans_py/d` | ABC D問題 | 212 |
 | `myans_py/e` | ABC E問題 | 28 |
 | `myans_py/EducationalDP` | Educational DP Contest | 8 |
 | `myans_py/tenkei90` | 競プロ典型90問 | 35 |

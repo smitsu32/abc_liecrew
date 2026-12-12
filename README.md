@@ -42,7 +42,7 @@ abc_liecrew/
 | ディレクトリ | 内容 | 解答数 |
 |---|---|---:|
 | `myans_py/ab` | ABC A・B問題 | 76 |
-| `myans_py/c` | ABC C問題 | 268 |
+| `myans_py/c` | ABC C問題 | 269 |
 | `myans_py/d` | ABC D問題 | 217 |
 | `myans_py/e` | ABC E問題 | 29 |
 | `myans_py/EducationalDP` | Educational DP Contest | 8 |

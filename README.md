@@ -14,7 +14,8 @@
 ```
 abc_liecrew/
 ├── myans_py/                  # Pythonの解答
-│   ├── ab/                    # ABC A・B問題
+│   ├── a/                     # ABC A問題
+│   ├── b/                     # ABC B問題
 │   ├── c/                     # ABC C問題
 │   ├── d/                     # ABC D問題
 │   ├── e/                     # ABC E問題
@@ -41,9 +42,10 @@ abc_liecrew/
 
 | ディレクトリ | 内容 | 解答数 |
 |---|---|---:|
-| `myans_py/ab` | ABC A・B問題 | 76 |
-| `myans_py/c` | ABC C問題 | 269 |
-| `myans_py/d` | ABC D問題 | 220 |
+| `myans_py/a` | ABC A問題 | 37 |
+| `myans_py/b` | ABC B問題 | 91 |
+| `myans_py/c` | ABC C問題 | 270 |
+| `myans_py/d` | ABC D問題 | 221 |
 | `myans_py/e` | ABC E問題 | 30 |
 | `myans_py/EducationalDP` | Educational DP Contest | 8 |
 | `myans_py/tenkei90` | 競プロ典型90問 | 36 |
@@ -68,7 +70,7 @@ abc_liecrew/
 標準入力から読み込み、標準出力に答えを出します。
 
 ```
-python myans_py/ab/abc310b.py < input.txt
+python myans_py/b/abc310b.py < input.txt
 ```
 
 一部の解答は[ac-library-python](https://github.com/not522/ac-library-python)と[sortedcontainers](https://github.com/grantjenks/python-sortedcontainers)を使います。実行する前に、次のコマンドでインストールしてください。

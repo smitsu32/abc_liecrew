@@ -11,7 +11,7 @@ import webbrowser
 from pathlib import Path
 
 USER = "liecrew"
-INTERVAL = 5
+INTERVAL = 1.1
 ROOT = Path(__file__).resolve().parent
 CACHE = Path(tempfile.gettempdir()) / f"atcoder_{USER}_submissions.json"
 API = "https://kenkoooo.com/atcoder/atcoder-api/v3/user/submissions?user={}&from_second={}"
@@ -36,7 +36,7 @@ def fetch_submissions():
         if len(page) < 500:
             break
         start = max(s["epoch_second"] for s in page) + 1
-        time.sleep(2)
+        time.sleep(1.1)
     CACHE.write_text(json.dumps(subs), encoding="utf-8")
     return subs
 

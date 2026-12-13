@@ -11,6 +11,7 @@ import webbrowser
 from pathlib import Path
 
 USER = "liecrew"
+INTERVAL = 5
 ROOT = Path(__file__).resolve().parent
 CACHE = Path(tempfile.gettempdir()) / f"atcoder_{USER}_submissions.json"
 API = "https://kenkoooo.com/atcoder/atcoder-api/v3/user/submissions?user={}&from_second={}"
@@ -141,9 +142,13 @@ def main():
     print(f"未追加: {len(todo)}件")
     print("ブラウザでコピーボタンを押すと保存して次を開きます。(ターミナルで s=飛ばす, q=終了)")
     saved = 0
+    opened = None
     try:
         for i, (url, path) in enumerate(todo, 1):
             print(f"\n[{i}/{len(todo)}] {path.relative_to(ROOT)}  {url}")
+            if opened is not None:
+                time.sleep(max(0, opened + INTERVAL - time.monotonic()))
+            opened = time.monotonic()
             webbrowser.open(url)
             action, code = wait_for_code(path.suffix)
             if action == "q":

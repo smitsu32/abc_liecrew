@@ -42,8 +42,8 @@ abc_liecrew/
 
 | ディレクトリ | 内容 | 解答数 |
 |---|---|---:|
-| `myans_py/a` | ABC A問題 | 130 |
-| `myans_py/b` | ABC B問題 | 176 |
+| `myans_py/a` | ABC A問題 | 171 |
+| `myans_py/b` | ABC B問題 | 194 |
 | `myans_py/c` | ABC C問題 | 270 |
 | `myans_py/d` | ABC D問題 | 221 |
 | `myans_py/e` | ABC E問題 | 30 |
